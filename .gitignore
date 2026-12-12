@@ -1,0 +1,14 @@
+﻿# IDE
+.idea/
+.vscode/
+
+# Node / build artefacts
+node_modules/
+*.log
+
+# Local archive of the previous document version
+design_docs/_archive/
+
+# OS files
+.DS_Store
+Thumbs.db
